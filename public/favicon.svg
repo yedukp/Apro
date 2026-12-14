@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <style>
+    ellipse, path { fill: #1c1c1c; }
+    @media (prefers-color-scheme: dark) {
+      ellipse, path { fill: #ffffff; }
+    }
+  </style>
+  <ellipse cx="11" cy="16" rx="10" ry="8" />
+  <path d="M23 8a8 8 0 0 1 0 16z" />
+</svg>
